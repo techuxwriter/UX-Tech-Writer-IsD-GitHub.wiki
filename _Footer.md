@@ -1,0 +1,1 @@
+Copyright © 2020 Keith A. Mahoney, UX Writer, Tech Writer, Instructional Designer. Email me at techuxwriter@gmail.com
