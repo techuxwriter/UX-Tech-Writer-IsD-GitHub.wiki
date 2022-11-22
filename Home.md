@@ -1,2 +1,1 @@
-
-<img width="416" alt="GitHub Cover" src="https://user-images.githubusercontent.com/61890341/203373187-ffdcad94-0a10-4338-9ef5-d23e42e38d93.png">
+<img width="1113" alt="GitHub Cover Page" src="https://user-images.githubusercontent.com/61890341/203373760-024ff62c-d10e-4389-b4b7-aeafc54b3b66.png">
