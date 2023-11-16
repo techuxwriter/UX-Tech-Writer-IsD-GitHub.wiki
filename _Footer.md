@@ -1,1 +1,1 @@
-Copyright © 2021 Keith A. Mahoney, UX Writer, Tech Writer, Instructional Designer. Email me at techuxwriter@gmail.com
+Copyright © 2023-24 Keith A. Mahoney, Manager, Tech Writer, UX Write, Instructional Designer & Project/Program Manager. Email me at techuxwriter@gmail.com
